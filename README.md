@@ -1,5 +1,8 @@
 # Eclipse Edapt™ - Migrating EMF Models
 
+## THIS PROJECT IS ARCHIVED
+This project’s repositories are archived and read-only. They remain available for reference, but are no longer actively maintained. If you are interested in resuming development, please contact the Eclipse Management Organization (EMO) at emo@eclipse-foundation.org.
+
 Eclipse Edapt™ is an EMF framework to migrate instances of Ecore models after changing an Ecore. This is typically used to migrate existing EMF-based data with a new release of a software with an updated Ecore model.
 
 ## Documentation
